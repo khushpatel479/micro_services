@@ -1,0 +1,5 @@
+#!/bin/sh
+mvn clean package
+docker build -t mc/msa_client .
+docker rm -f msa_client 2>/dev/null || true
+docker run -it --name msa_client -p 8080:8080 --name msa_client mc/msa_client

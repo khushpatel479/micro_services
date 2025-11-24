@@ -1,0 +1,10 @@
+client\Client.class
+com\mycompany\msa_resource\config\CrossOriginResourceSharingFilter.class
+ejb\crude.class
+entity\Users.class
+com\mycompany\msa_resource\config\BootStrap.class
+com\mycompany\msa_resource\config\Producers.class
+com\mycompany\msa_resource\service\ExampleService.class
+com\mycompany\msa_resource\service\HealthCheckService.class
+com\mycompany\msa_resource\service\package-info.class
+ejb\crudeLocal.class

@@ -1,0 +1,5 @@
+#!/bin/sh
+mvn clean package
+docker build -t cm/msa_resource .
+docker rm -f msa_resource 2>/dev/null || true
+docker run -it --name msa_resource -p 8080:8080 --name msa_resource cm/msa_resource
